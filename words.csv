@@ -1,0 +1,993 @@
+ALGORITAM,9,"Diskretni niz koraka koji deterministički transformira ulaz u izlaz (Računalstvo)"
+BAJTOVI,7,"Osnovne jedinice memorije koje grupiraju bitove u adresabilne cjeline (Računalstvo)"
+REGISTAR,8,"Najbrža memorijska lokacija unutar procesora za privremeno spremanje (Računalstvo)"
+KOMPILACIJA,11,"Prevođenje izvornog koda u strojni jezik prije izvođenja (Računalstvo)"
+ENKRIPCIJA,10,"Transformacija podataka u nečitljiv oblik radi zaštite (Kriptografija)"
+DEKRIPCIJA,10,"Obrnuti proces vraćanja šifriranog sadržaja u izvorni oblik (Kriptografija)"
+PROTOKOL,8,"Skup pravila koji upravlja komunikacijom između sustava (Računalstvo)"
+LATENCIJA,9,"Vremensko kašnjenje između zahtjeva i odgovora u sustavu (Računalstvo)"
+MEMORIJA,8,"Hijerarhijski sloj pohrane koji varira po brzini i kapacitetu (Računalstvo)"
+KERNEL,6,"Jezgra operacijskog sustava koja upravlja resursima (Računalstvo)"
+HASHIRANJE,10,"Preslikavanje podataka u fiksnu duljinu radi identifikacije (Računalstvo)"
+BUFFER,6,"Privremeno spremište za ublažavanje razlika u brzini (Računalstvo)"
+FIREWALL,8,"Logička barijera koja filtrira mrežni promet (Računalstvo)"
+THREAD,6,"Jedinica izvršavanja unutar procesa koja dijeli resurse (Računalstvo)"
+PROCES,6,"Izolirana instanca programa u izvođenju (Računalstvo)"
+VIRTUALIZACIJA,13,"Apstrakcija hardvera koja omogućuje višestruke sustave (Računalstvo)"
+KONTEJNER,9,"Izolirano okruženje koje dijeli jezgru sustava (Računalstvo)"
+SINAPSA,7,"Mjesto prijenosa signala između neurona (Biologija)"
+NEURON,6,"Stanica specijalizirana za prijenos električnih impulsa (Biologija)"
+GLUKOZA,7,"Primarni izvor energije za stanične procese (Biologija)"
+ATPASE,6,"Enzim koji razgrađuje ATP oslobađajući energiju (Kemija)"
+HEMOGLOBIN,10,"Protein koji reverzibilno veže kisik u krvi (Biologija)"
+FAGOCITOZA,10,"Proces unosa čestica u stanicu putem membranskog omotača (Biologija)"
+MITOHONDRIJ,11,"Organel koji generira energiju oksidativnom fosforilacijom (Biologija)"
+RIBOSOM,8,"Mjesto sinteze proteina na temelju mRNA (Biologija)"
+TRANSKRIPCIJA,13,"Prepisivanje genetske informacije iz DNA u RNA (Biologija)"
+TRANSLACIJA,11,"Prevođenje mRNA u niz aminokiselina (Biologija)"
+ENZIM,5,"Biokatalizator koji snižava energiju aktivacije reakcije (Kemija)"
+SUBSTRAT,8,"Molekula na koju enzim specifično djeluje (Kemija)"
+HOMEOSTAZA,10,"Održavanje stabilnih unutarnjih uvjeta organizma (Biologija)"
+OSMOZA,6,"Pasivni prijenos vode kroz membranu prema koncentraciji (Biologija)"
+DIFUZIJA,8,"Spontano kretanje čestica niz koncentracijski gradijent (Fizika)"
+KATALIZA,8,"Proces ubrzavanja kemijske reakcije bez potrošnje (Kemija)"
+ANODA,5,"Elektroda gdje dolazi do oksidacije (Kemija)"
+KATODA,6,"Elektroda gdje dolazi do redukcije (Kemija)"
+REDUKCIJA,9,"Primanje elektrona u kemijskoj reakciji (Kemija)"
+OKSIDACIJA,10,"Gubitak elektrona uz povećanje oksidacijskog broja (Kemija)"
+pH,2,"Mjera kiselosti (aciditeta) ili lužnatosti (alkaliteta) (Kemija)"
+PUFER,5,"Sustav koji ublažava promjene kiselosti (Kemija)"
+AMINOKISELINA,13,"Gradivna jedinica proteina s amin i karboksilnom skupinom (Biologija)"
+PEPTID,6,"Kratki lanac aminokiselina povezan peptidnim vezama (Biologija)"
+PROTEIN,7,"Polimer koji izvršava strukturalne i funkcionalne uloge (Biologija)"
+LIPIDI,6,"Hidrofobne molekule koje tvore membrane i pohranjuju energiju (Biologija)"
+FOSFOLIPID,10,"Amfipatska molekula koja gradi dvosloj membrane (Biologija)"
+DNA,3,"Dvolančana spiralna molekula (Biologija)"
+GENOM,5,"Ukupna genetska informacija organizma (Biologija)"
+PLAZMID,7,"Kružni DNA element neovisan o kromosomu (Biologija)"
+BAKTERIJA,9,"Prokariotski organizam bez jezgre (Biologija)"
+VIRUS,5,"Infektivna čestica koja zahtijeva domaćina za replikaciju (Biologija)"
+ANTIGEN,7,"Molekula koja izaziva imunološki odgovor (Medicina)"
+ANTITIJELA,10,"Proteini koji specifično prepoznaju antigene (Medicina)"
+IMUNITET,8,"Sposobnost organizma da se obrani od patogena (Medicina)"
+UPALA,5,"Lokalni odgovor tkiva na oštećenje (Medicina)"
+NEKROZA,7,"Smrt stanica uz gubitak integriteta membrane (Medicina)"
+APOPTOZA,8,"Programirana smrt stanice bez upale (Medicina)"
+KAPILARA,8,"Najmanja krvna žila za izmjenu tvari (Anatomija)"
+VENA,4,"Krvna žila koja vraća krv prema srcu (Anatomija)"
+ARTERIJA,8,"Krvna žila koja odvodi krv iz srca (Anatomija)"
+SINUS,5,"Šupljina obložena sluznicom povezana s nosnom šupljinom (Anatomija)"
+ALVEOLA,7,"Mjesto izmjene plinova u plućima (Anatomija)"
+BRONH,5,"Dišni put koji vodi zrak u pluća (Anatomija)"
+NEFRON,6,"Funkcionalna jedinica bubrega (Anatomija)"
+GLOMERUL,8,"Kapilarni splet gdje započinje filtracija krvi (Anatomija)"
+TUBUL,5,"Kanalić gdje se odvija reapsorpcija i sekrecija (Anatomija)"
+URIN,4,"Konačni produkt filtracije i reapsorpcije (Medicina)"
+HEPATOCIT,9,"Stanica jetre uključena u metabolizam (Biologija)"
+BILIRUBIN,9,"Produkt razgradnje hemoglobina (Medicina)"
+KOAGULACIJA,11,"Kaskadni proces zgrušavanja krvi (Medicina)"
+TROMBOZA,8,"Stvaranje ugruška unutar krvne žile (Medicina)"
+EMBOLIJA,8,"Začepljenje žile pokretnim ugruškom (Medicina)"
+DOPAMIN,7,"Neurotransmiter povezan s nagradom i motivacijom (Biologija)"
+SEROTONIN,9,"Molekula koja regulira raspoloženje i san (Biologija)"
+ADRENALIN,9,"Hormon koji priprema tijelo za stres (Biologija)"
+INSULIN,7,"Hormon koji regulira razinu glukoze u krvi (Biologija)"
+GLUKAGON,8,"Hormon koji povisuje razinu glukoze (Biologija)"
+HIPOKSIJA,8,"Nedostatak kisika u tkivima (Medicina)"
+ISKEMIJA,8,"Smanjen dotok krvi u tkivo (Medicina)"
+ANEMIJA,7,"Smanjen kapacitet prijenosa kisika u krvi (Medicina)"
+LEUKOCIT,8,"Bijela krvna stanica uključena u obranu (Biologija)"
+ERITROCIT,9,"Crvena krvna stanica koja nosi kisik (Biologija)"
+TROMBOCIT,9,"Stanica uključena u zgrušavanje krvi (Biologija)"
+CITOKIN,7,"Signalna molekula imunološkog sustava (Biologija)"
+PATOGEN,7,"Uzročnik bolesti koji izaziva infekciju (Medicina)"
+TOKSIN,6,"Otrovna tvar proizvedena biološki (Medicina)"
+ANTIBIOTIK,10,"Spoj koji inhibira rast bakterija (Medicina)"
+REZISTENCIJA,12,"Sposobnost mikroorganizma da preživi terapiju (Medicina)"
+MUTACIJA,8,"Trajna promjena genetskog materijala (Biologija)"
+REPLIKACIJA,11,"Udvostručavanje DNA prije diobe (Biologija)"
+FERMENTACIJA,12,"Anaerobni proces dobivanja energije (Biologija)"
+GLIKOLIZA,9,"Put razgradnje glukoze u citoplazmi (Biologija)"
+KREBSOVCIKLUS,12,"Ciklički put oksidacije acetilnih skupina (Biologija)"
+OKSIDATIVNA,11,"Dio procesa staničnog disanja, odnosi se na oksidativnu fosforilaciju (Biokemija)"
+FOSFORILACIJA,12,"Dodavanje fosfatne skupine molekuli (Kemija)"
+ELEKTROLIT,10,"Ion koji provodi električnu struju u otopini (Kemija)"
+OSJETLJIVOST,11,"Sposobnost detekcije podražaja (Biologija)"
+ADAPTACIJA,10,"Prilagodba organizma na promjene okoline (Biologija)"
+EVOLUCIJA,9,"Proces promjene genetske strukture kroz generacije (Biologija)"
+SELEKCIJA,9,"Preferencijalno preživljavanje određenih jedinki (Biologija)"
+GENOTIP,7,"Genetski sastav organizma (Biologija)"
+FENOTIP,8,"Manifestacija genotipa u okolišu (Biologija)"
+KROMOSOM,9,"Struktura koja nosi gene (Biologija)"
+TELOMERA,8,"Završni dio kromosoma koji štiti DNA (Biologija)"
+CENTROMERA,10,"Regija gdje se kromosomi razdvajaju (Biologija)"
+SPORULACIJA,11,"Formiranje otpornih spora kod bakterija (Biologija)"
+BIOFILM,7,"Organizirana zajednica mikroorganizama na površini (Biologija)"
+ANTISEPTIK,10,"Sredstvo koje smanjuje broj mikroba na tkivu (Medicina)"
+STERILIZACIJA,12,"Potpuno uklanjanje svih mikroorganizama (Medicina)"
+DEZINFEKCIJA,12,"Smanjenje patogenih mikroorganizama na površini (Medicina)"
+INKUBACIJA,10,"Razdoblje između infekcije i simptoma (Medicina)"
+VIRULENCIJA,10,"Stupanj patogenosti mikroorganizma (Medicina)"
+EPIDEMIJA,9,"Brzo širenje bolesti u populaciji (Medicina)"
+PANDEMIJA,9,"Globalno širenje zarazne bolesti (Medicina)"
+ZOONOZA,8,"Bolest koja prelazi sa životinja na ljude (Medicina)"
+ENDOSKOPIJA,11,"Pregled unutrašnjosti tijela optičkim instrumentom (Medicina)"
+BIOPSIJA,8,"Uzimanje uzorka tkiva za analizu (Medicina)"
+DIJAGNOZA,9,"Identifikacija bolesti na temelju simptoma (Medicina)"
+PROGNOZA,8,"Predviđanje tijeka bolesti (Medicina)"
+TERAPIJA,8,"Skup postupaka za liječenje bolesti (Medicina)"
+ANALGETIK,9,"Sredstvo koje ublažava bol (Medicina)"
+SEDATIV,7,"Sredstvo koje smanjuje uzbuđenje živčanog sustava (Medicina)"
+ANESTEZIJA,10,"Privremeni gubitak osjeta boli (Medicina)"
+REHABILITACIJA,12,"Proces vraćanja funkcije nakon ozljede (Medicina)"
+METABOLIZAM,11,"Ukupnost kemijskih reakcija u organizmu (Biologija)"
+KATABOLIZAM,11,"Razgradni procesi uz oslobađanje energije (Biologija)"
+ANABOLIZAM,10,"Sintetski procesi uz potrošnju energije (Biologija)"
+FIZIOLOGIJA,11,"Proučavanje funkcija živih sustava (Biologija)"
+ANATOMIJA,9,"Proučavanje strukture tijela (Biologija)"
+HISTOLOGIJA,11,"Proučavanje tkiva na mikroskopskoj razini (Biologija)"
+CITOLOGIJA,10,"Proučavanje stanica (Biologija)"
+BIOKEMIJA,9,"Proučavanje kemijskih procesa u živim bićima (Kemija)"
+GENETIKA,8,"Proučavanje nasljeđivanja i varijacija (Biologija)"
+MIKROBIOLOGIJA,12,"Znanost o mikroorganizmima i njihovim interakcijama (Biologija)"
+PARAZIT,7,"Organizam koji živi na račun domaćina (Biologija)"
+SIMBIOZA,8,"Blizak odnos između različitih vrsta (Biologija)"
+KOMENSALIZAM,11,"Odnos gdje jedna vrsta ima korist bez štete za drugu (Biologija)"
+MUTAGEN,7,"Faktor koji uzrokuje mutacije (Biologija)"
+KARCINOM,8,"Zloćudni tumor epitelnog podrijetla (Medicina)"
+SARKOM,6,"Zloćudni tumor vezivnog tkiva (Medicina)"
+LEUKEMIJA,9,"Zloćudna bolest krvotvornih stanica (Medicina)"
+METASTAZA,9,"Širenje tumora na udaljena mjesta (Medicina)"
+ONKOGEN,7,"Gen koji potiče razvoj tumora (Medicina)"
+APOPTOTICKI,11,"Proces povezan s programiranom smrću stanice (Medicina)"
+ENDOKRINI,9,"Sustav žlijezda koji luči hormone u krv (Biologija)"
+EGZOKRINI,9,"Sustav žlijezda koje izlučuju sekrete kroz kanale (Biologija)"
+NEUROLOGIJA,11,"Proučavanje živčanog sustava i poremećaja (Medicina)"
+KARDIOLOGIJA,12,"Proučavanje srca i krvnih žila (Medicina)"
+PULMOLOGIJA,11,"Proučavanje pluća i disanja (Medicina)"
+DERMATOLOGIJA,12,"Proučavanje kože i njenih bolesti (Medicina)"
+GASTROLOGIJA,12,"Proučavanje probavnog sustava (Medicina)"
+UROLOGIJA,9,"Proučavanje mokraćnog sustava (Medicina)"
+NEFROLOGIJA,11,"Proučavanje bubrega (Medicina)"
+HEMATOLOGIJA,11,"Proučavanje krvi i krvnih bolesti (Medicina)"
+IMUNOLOGIJA,11,"Proučavanje imunološkog sustava (Medicina)"
+VIROLOGIJA,10,"Proučavanje virusa i njihovih mehanizama (Medicina)"
+BAKTERIOLOGIJA,12,"Proučavanje bakterija (Biologija)"
+MIKOLOGIJA,10,"Proučavanje gljiva (Biologija)"
+PARAZITOLOGIJA,12,"Proučavanje parazita (Biologija)"
+KOMPRESIJA,10,"Smanjenje entropije zapisa uz prihvatljiv gubitak ili bez njega (Računalstvo)"
+ENKODER,7,"Mehanizam koji preslikava podatke u drugi reprezentacijski prostor (Računalstvo)"
+DEKODER,7,"Proces koji rekonstruira izvor iz kodirane domene (Računalstvo)"
+LATENCIJA,9,"Nevidljivo kašnjenje koje razdvaja zahtjev i odziv (Računalstvo)"
+PROPUSNOST,10,"Količina podataka koja prolazi kroz kanal po jedinici vremena (Računalstvo)"
+SKALABILNOST,12,"Sposobnost sustava da zadrži performanse uz rast opterećenja (Računalstvo)"
+REDUNDANCIJA,11,"Namjerno udvostručenje elemenata radi otpornosti (Računalstvo)"
+SINHRONIZACIJA,12,"Usklađivanje vremenskih stanja među distribuiranim čvorovima (Računalstvo)"
+ASINHRONO,9,"Model gdje događaji ne čekaju međusobno dovršenje (Računalstvo)"
+KONKURENTNOST,12,"Paralelno napredovanje više zadataka uz dijeljenje resursa (Računalstvo)"
+MUTEX,5,"Mehanizam uzajamnog isključivanja za kritične sekcije (Računalstvo)"
+SEMAFOR,7,"Brojčani čuvar pristupa ograničenim resursima (Računalstvo)"
+CACHE,5,"Brza memorija koja amortizira skupe pristupe (Računalstvo)"
+HEAP,4,"Struktura memorije za dinamičku alokaciju (Računalstvo)"
+STOG,4,"Struktura posljednji-unutra-prvi-van za pozive funkcija (Računalstvo)"
+REKURZIJA,9,"Samopozivanje funkcije koje razlaže problem (Računalstvo)"
+ITERACIJA,9,"Ponavljanje postupka do zadovoljenja uvjeta (Računalstvo)"
+HASHIRANJE,10,"Sažimanje ulaza u fiksni otisak identiteta (Računalstvo)"
+KOLIZIJA,8,"Sudar različitih ulaza u isti hash izlaz (Računalstvo)"
+KRIPTOGRAFIJA,12,"Umijeće skrivanja značenja kroz matematičke transformacije (Kriptografija)"
+SIMETRICNO,10,"Model gdje isti ključ otvara i zaključava podatke (Kriptografija)"
+ASIMETRICNO,11,"Model s parom javnog i privatnog ključa (Kriptografija)"
+CERTIFIKAT,10,"Digitalna potvrda identiteta izdana od autoriteta (Kriptografija)"
+POTPIS,6,"Kriptografski dokaz izvornosti i integriteta (Kriptografija)"
+INTEGRITET,9,"Svojstvo neizmijenjenosti kroz prijenos i pohranu (Kriptografija)"
+AUTENTIKACIJA,12,"Provjera identiteta prije odobrenja pristupa (Kriptografija)"
+AUTORIZACIJA,12,"Određivanje dopuštenih akcija nakon provjere identiteta (Kriptografija)"
+VIRTUALIZACIJA,12,"Apstrakcija hardvera u više izoliranih okruženja (Računalstvo)"
+HIPERVIZOR,10,"Sloj koji upravlja virtualnim strojevima (Računalstvo)"
+KONTEJNER,9,"Izolirani paket aplikacije s ovisnostima (Računalstvo)"
+ORKESTRACIJA,12,"Koordinacija rasporeda i života kontejnera (Računalstvo)"
+DEPLOYMENT,10,"Proces plasiranja aplikacije u izvršno okruženje (Računalstvo)"
+ROLLBACK,8,"Povrat na prethodno stabilno stanje sustava (Računalstvo)"
+PIPELINE,8,"Automatizirani lanac izgradnje i isporuke (Računalstvo)"
+MONOLIT,7,"Arhitektura gdje su sve funkcije u jednoj cjelini (Računalstvo)"
+MIKROSERVIS,11,"Razdvajanje sustava na male neovisne servise (Računalstvo)"
+LATENTNOST,10,"Skriveno stanje spremno za aktivaciju u memoriji (Računalstvo)"
+SERIJALIZACIJA,12,"Pretvaranje struktura u tok bajtova (Računalstvo)"
+DESERIJALIZACIJA,12,"Rekonstrukcija struktura iz toka bajtova (Računalstvo)"
+INDEKSIRANJE,12,"Organizacija podataka radi ubrzanog pretraživanja (Računalstvo)"
+OPTIMIZACIJA,12,"Poboljšanje performansi kroz prilagodbu parametara (Računalstvo)"
+DEADLOCK,8,"Stanje uzajamnog čekanja bez izlaza (Računalstvo)"
+STARVATION,9,"Izgladnjivanje procesa zbog nepravedne raspodjele (Računalstvo)"
+LOADBALANSER,11,"Raspodjela opterećenja među čvorovima (Računalstvo)"
+THROTTLING,10,"Ograničavanje brzine zahtjeva radi stabilnosti (Računalstvo)"
+PROTOK,6,"Mjera brzine prijenosa kroz komunikacijski kanal (Računalstvo)"
+KOMPATIBILNOST,12,"Sposobnost sustava da surađuje s drugim sustavima (Računalstvo)"
+INTEROPERABILNOST,12,"Sposobnost različitih sustava da razmjenjuju podatke (Računalstvo)"
+SPARTA,6,"Polis gdje disciplina nadjačava individualnost (Povijest)"
+ATENA,5,"Grad gdje se politika pretače u filozofiju (Povijest)"
+RIM,3,"Glavni grad Carstva koje je okusilo vječnost (Povijest)"
+RIMLJANI,8,"Graditelji carstva kroz ceste i zakone (Povijest)"
+LEGIONAR,9,"Vojnik čija formacija nadjačava kaos bojišta (Povijest)"
+GLADIJATOR,10,"Onaj koji zabavlja smrću u areni (Povijest)"
+SENAT,5,"Tijelo koje savjetuje i kontrolira vlast (Politika)"
+KONZUL,6,"Privremeni vrh izvršne moći (Politika)"
+REPUBLIKA,9,"Politički sustav bez nasljednog vladara (Politika)"
+CARSTVO,8,"Struktura vlasti koja centralizira moć (Politika)"
+FEUDALIZAM,10,"Mreža lojalnosti zamijenjena za zemlju (Povijest)"
+KRIŽAR,6,"Nositelj rata pod simbolom vjere (Povijest)"
+KRIŽARSKI,9,"Povezan s vojnim pohodima religijske naravi (Povijest)"
+INKVIZICIJA,11,"Institucija koja traži herezu kroz ispitivanje (Povijest)"
+RENESANSA,9,"Ponovno rođenje ideja iz antičkog pepela (Povijest)"
+HUMANIZAM,9,"Pokret koji čovjeka stavlja u središte svijeta (Filozofija)"
+REFORMACIJA,11,"Raskol koji mijenja lice religijske Europe (Povijest)"
+PROSVJETITELJSTVO,12,"Era gdje razum nadvladava dogmu (Povijest)"
+REVOLUCIJA,10,"Nagli prevrat društvenog poretka (Politika)"
+INDUSTRIJALIZACIJA,12,"Preobrazba proizvodnje kroz strojeve (Povijest)"
+KOLONIZACIJA,12,"Širenje utjecaja izvan matične zemlje (Povijest)"
+IMPERIJALIZAM,12,"Politika dominacije nad slabijima (Politika)"
+DEMOKRACIJA,10,"Sustav gdje narod delegira vlast (Politika)"
+OLIGARHIJA,10,"Vlast koncentrirana u rukama nekolicine (Politika)"
+MONARHIJA,9,"Vlast koja se prenosi nasljeđem (Politika)"
+DIKTATURA,10,"Režim bez tolerancije prema opoziciji (Politika)"
+TOTALITARIZAM,12,"Sveobuhvatna kontrola društva od strane države (Politika)"
+NACIONALIZAM,12,"Ideja identiteta vezana uz narod (Politika)"
+SAVEZNISTVO,11,"Političko udruživanje radi zajedničkog cilja (Politika)"
+PRIMIRJE,8,"Privremeni prekid neprijateljstva (Politika)"
+ANAKRONIZAM,11,"Pogrešno smještanje pojma izvan vremena (Filozofija)"
+KRONIKA,7,"Zapis događaja u vremenskom slijedu (Povijest)"
+ARHEOLOGIJA,11,"Proučavanje prošlosti kroz materijalne ostatke (Povijest)"
+EPIGRAFIJA,10,"Analiza natpisa uklesanih u trajne materijale (Povijest)"
+ZEUS,4,"Vrhovni vladar neba koji upravlja gromom (Mitologija)"
+HERA,4,"Čuvarica braka s osvetničkim temperamentom (Mitologija)"
+POSEJDON,8,"Gospodar mora koji potresa zemlju (Mitologija)"
+HADES,5,"Vladar podzemlja i čuvar duša (Mitologija)"
+ATENA,5,"Božica mudrosti rođena iz glave oca (Mitologija)"
+ARES,4,"Personifikacija rata i sukoba (Mitologija)"
+APOLON,6,"Donositelj svjetla i proročanstva (Mitologija)"
+ARTEMIDA,8,"Čuvarica divljine i lova (Mitologija)"
+HEFEST,6,"Kovač bogova koji oblikuje metal (Mitologija)"
+AFRODITA,8,"Utjelovljenje privlačnosti i žudnje (Mitologija)"
+ERMES,5,"Glasnik koji prelazi granice svjetova (Mitologija)"
+PERSEFONA,9,"Kraljica podzemlja između dva svijeta (Mitologija)"
+PROMETEJ,8,"Titan koji krade vatru za ljude (Mitologija)"
+ATLAS,5,"Nosač nebeskog svoda na ramenima (Mitologija)"
+MEDUZA,6,"Pogled koji pretvara život u kamen (Mitologija)"
+PEGAS,5,"Krila koja uzdižu mit iznad zemlje (Mitologija)"
+MINOTAUR,9,"Čudovište u labirintu ljudske i zvjerske prirode (Mitologija)"
+LABIRINT,8,"Zamršeni prostor bez očitog izlaza (Mitologija)"
+ORFEJ,5,"Glazbom pokušava nadmudriti smrt (Mitologija)"
+EURIDIKA,8,"Sjena izgubljena zbog okreta unatrag (Mitologija)"
+NARCIS,6,"Ogledalo koje postaje zamka vlastitog lika (Mitologija)"
+SIRENA,6,"Glas koji vodi moreplovce u propast (Mitologija)"
+HARPIJA,7,"Krila koja donose kaznu i oluju (Mitologija)"
+KENTAUR,7,"Pola čovjek pola zvijer u sukobu instinkta (Mitologija)"
+HIDRA,5,"Zmija kojoj glave rastu iz odsječenog (Mitologija)"
+KIMERA,6,"Spajanje nespojivog u jedno biće (Mitologija)"
+TITANI,6,"Prastari bogovi prije poretka Olimpa (Mitologija)"
+OLIMP,5,"Planina gdje boravi božanski poredak (Mitologija)"
+MOIRE,5,"One koje tkaju i režu nit života (Mitologija)"
+ERINIJE,7,"Osvetnice koje progone krivnju (Mitologija)"
+HESTIJA,7,"Tiha čuvarica ognjišta i doma (Mitologija)"
+DIONIZ,6,"Bog ekstaze koji briše granice razuma (Mitologija)"
+SATIRI,6,"Pratnja nagona i razuzdanosti (Mitologija)"
+NEMEZIS,7,"Ravnoteža koja kažnjava pretjerivanje (Mitologija)"
+DERIVACIJA,10,"Lokalna mjera promjene funkcije kroz granični prijelaz (Matematika)"
+INTEGRAL,8,"Akumulacija beskonačno malih doprinosa u konačnu veličinu (Matematika)"
+VEKTOR,6,"Usmjereni iznos definiran duljinom i smjerom (Matematika)"
+SKALAR,6,"Veličina bez smjera koja opisuje samo intenzitet (Matematika)"
+MATRICA,7,"Tablični raspored elemenata koji modelira transformacije (Matematika)"
+DETERMINANTA,12,"Skalarni pokazatelj invertibilnosti linearne transformacije (Matematika)"
+EIGENVEKTOR,11,"Vektor koji ostaje kolinearan nakon transformacije (Matematika)"
+EIGENVRIJEDNOST,12,"Skalar koji skalira vlastiti vektor u transformaciji (Matematika)"
+KONVERGENCIJA,12,"Približavanje niza određenoj vrijednosti (Matematika)"
+DIVERGENCIJA,12,"Razilaženje niza bez konačne granice (Matematika)"
+ASIMPTOTA,9,"Linija kojoj se funkcija približava bez dodira (Matematika)"
+GRANICA,7,"Vrijednost kojoj funkcija teži u okolini točke (Matematika)"
+LOGARITAM,9,"Inverzna operacija potenciranja (Matematika)"
+EKSPONENT,9,"Snaga koja određuje rast funkcije (Matematika)"
+KOMBINATORIKA,12,"Proučavanje rasporeda i izbora elemenata (Matematika)"
+PERMUTACIJA,11,"Uređeni raspored svih elemenata skupa (Matematika)"
+VARIJACIJA,9,"Uređeni izbor dijela elemenata skupa (Matematika)"
+KOMBINACIJA,10,"Neuređeni izbor elemenata bez ponavljanja (Matematika)"
+VJEROJATNOST,12,"Kvantifikacija nesigurnosti ishoda (Matematika)"
+STATISTIKA,10,"Analiza podataka kroz uzorke i distribucije (Matematika)"
+VARIJANCA,9,"Mjera raspršenosti oko srednje vrijednosti (Matematika)"
+DEVIJACIJA,10,"Prosječno odstupanje od srednje vrijednosti (Matematika)"
+FUNKCIJA,8,"Preslikavanje elemenata iz domene u kodomenu (Matematika)"
+DOMENA,6,"Skup svih dopuštenih ulaza funkcije (Matematika)"
+KODOMENA,8,"Skup potencijalnih izlaza funkcije (Matematika)"
+SURJEKCIJA,10,"Preslikavanje koje pokriva cijelu kodomenu (Matematika)"
+INJEKCIJA,9,"Preslikavanje bez spajanja različitih elemenata (Matematika)"
+BIJEKCIJA,9,"Preslikavanje koje je i injektivno i surjektivno (Matematika)"
+POLINOM,7,"Algebarski izraz sastavljen od potencija varijable (Matematika)"
+KORIJEN,7,"Vrijednost za koju funkcija daje nulu (Matematika)"
+PARABOLA,8,"Krivulja definirana kvadratnom funkcijom (Matematika)"
+HIPERBOLA,9,"Krivulja s dvije grane i asimptotama (Matematika)"
+ELIPSA,6,"Skup točaka s konstantnim zbrojem udaljenosti (Matematika)"
+RAVNINA,7,"Dvodimenzionalni prostor bez zakrivljenosti (Matematika)"
+TETRAEDAR,9,"Trodimenzionalni lik s četiri trokuta (Matematika)"
+KUBUS,5,"Pravilno tijelo s jednakim bridovima (Matematika)"
+SFERA,5,"Skup točaka jednako udaljenih od središta (Matematika)"
+GALAKSIJA,9,"Gravitacijski vezana skupina zvijezda i plina (Astronomija)"
+NEBULA,6,"Oblak plina gdje nastaju zvijezde (Astronomija)"
+SUPERNOVA,9,"Eksplozivni kraj života masivne zvijezde (Astronomija)"
+PULSAR,6,"Rotirajući ostatak zvijezde koji emitira impulse (Astronomija)"
+KVASAR,6,"Ekstremno sjajan aktivni galaktički centar (Astronomija)"
+CRNARUPA,8,"Regija gdje gravitacija sprječava bijeg svjetlosti (Astronomija)"
+HORIZONT,8,"Granica vidljivosti događaja oko crne rupe (Astronomija)"
+SINGULARNOST,12,"Točka beskonačne gustoće u teoriji gravitacije (Fizika)"
+ORBITA,6,"Putanja tijela pod utjecajem gravitacije (Astronomija)"
+PERIHEL,7,"Najbliža točka planete prema Suncu (Astronomija)"
+AFELIJ,6,"Najudaljenija točka planete od Sunca (Astronomija)"
+EKLIPTIKA,9,"Ravnina u kojoj se kreću planeti (Astronomija)"
+ROTACIJA,8,"Okretanje tijela oko vlastite osi (Fizika)"
+REVOLUCIJA,10,"Kretanje tijela oko drugog tijela (Astronomija)"
+ZODIJAK,7,"Pojas neba kroz koji prolaze planeti (Astronomija)"
+ASTEROID,8,"Manje tijelo koje kruži oko Sunca (Astronomija)"
+KOMET,5,"Ledeno tijelo s repom pri približavanju Suncu (Astronomija)"
+METEORIT,8,"Ostatak koji preživi prolazak kroz atmosferu (Astronomija)"
+TELESKOP,8,"Instrument za promatranje udaljenih objekata (Astronomija)"
+SPEKTAR,7,"Raspodjela svjetlosti po valnim duljinama (Fizika)"
+CRVENI-POMAK,12,"Pomak spektra zbog udaljavanja objekta (Astronomija)"
+PARSEK,6,"Jedinica udaljenosti temeljena na paralaksi (Astronomija)"
+SVJETLOSNA-GODINA,17,"Udaljenost koju svjetlost prijeđe u jednoj godini (Astronomija)"
+MAGNITUDA,9,"Mjera sjaja nebeskog objekta (Astronomija)"
+KONSTELACIJA,12,"Skup zvijezda prepoznatljivog uzorka (Astronomija)"
+ZENIT,5,"Točka točno iznad promatrača (Astronomija)"
+NADIR,5,"Točka točno ispod promatrača (Astronomija)"
+INERCIJA,8,"Svojstvo tijela da zadrži stanje gibanja (Fizika)"
+AKCELERACIJA,12,"Promjena brzine u vremenu (Fizika)"
+BRZINA,7,"Prijeđeni put u jedinici vremena (Fizika)"
+SILA,4,"Uzrok promjene gibanja tijela (Fizika)"
+IMPULS,6,"Produkt sile i vremena djelovanja (Fizika)"
+ENERGIJA,8,"Sposobnost obavljanja rada (Fizika)"
+RAD,4,"Prijenos energije kroz silu i pomak (Fizika)"
+SNAGA,5,"Brzina obavljanja rada (Fizika)"
+MOMENT,6,"Rotacijski učinak sile oko osi (Fizika)"
+TORZIJA,7,"Deformacija uvijanjem (Fizika)"
+FREKVENCIJA,11,"Broj ponavljanja periodičnog procesa u sekundi (Fizika)"
+VALNADULJINA,12,"Udaljenost između dva uzastopna vrha vala (Fizika)"
+AMPLITUDA,9,"Maksimalno odstupanje vala od ravnoteže (Fizika)"
+INTERFERENCIJA,12,"Supozicija valova koja daje pojačanja i poništenja (Fizika)"
+REFRAKCIJA,10,"Promjena smjera vala pri prelasku granice (Fizika)"
+REFLEKSIJA,10,"Odbijanje vala od površine (Fizika)"
+DIFRAKCIJA,10,"Širenje vala kroz uske otvore (Fizika)"
+POLARIZACIJA,12,"Orijentacija titranja vala u određenom smjeru (Fizika)"
+TERMODINAMIKA,12,"Proučavanje prijenosa topline i energije (Fizika)"
+ENTROPIJA,9,"Mjera nereda ili neuređenosti sustava (Fizika)"
+ENTALPIJA,9,"Ukupna toplinska energija sustava (Fizika)"
+IZOTERMA,8,"Proces pri konstantnoj temperaturi (Fizika)"
+IZOBARA,7,"Proces pri konstantnom tlaku (Fizika)"
+IZOHORA,7,"Proces pri konstantnom volumenu (Fizika)"
+PLAZMA,6,"Stanje tvari ioniziranih čestica (Fizika)"
+IONIZACIJA,10,"Proces stvaranja iona (Fizika)"
+ELEKTRON,8,"Negativno nabijena elementarna čestica (Fizika)"
+PROTON,6,"Pozitivno nabijena čestica jezgre (Fizika)"
+NEUTRON,7,"Neutralna čestica u jezgri atoma (Fizika)"
+KVANT,5,"Najmanja diskretna jedinica energije (Fizika)"
+KONTINENT,9,"Velika kopnena masa omeđena oceanima (Geografija)"
+POLUOTOK,8,"Kopno okruženo vodom s tri strane (Geografija)"
+OTOK,4,"Kopno potpuno okruženo vodom (Geografija)"
+ARHIPELAG,9,"Skupina otoka povezanih geografijom (Geografija)"
+DELTA,5,"Područje gdje rijeka taloži nanos prije ušća (Geografija)"
+ESTUAR,6,"Lijevkasto ušće pod utjecajem plime (Geografija)"
+RIJEKA,6,"Tok vode koji teče prema nižim nadmorskim visinama (Geografija)"
+IZVOR,5,"Mjesto gdje voda izlazi na površinu (Geografija)"
+SLIV,4,"Područje koje prikuplja oborinske vode (Geografija)"
+RELJEF,6,"Ukupnost oblika Zemljine površine (Geografija)"
+PLATO,5,"Uzdignuta ravna površina (Geografija)"
+KANJON,6,"Uska dolina strmih strana (Geografija)"
+LEDENJAK,8,"Pokretna masa leda koja oblikuje krajolik (Geografija)"
+TUNDRA,6,"Hladno područje s niskom vegetacijom (Geografija)"
+TAJGA,5,"Šumski pojas crnogorične vegetacije (Geografija)"
+SAVANA,6,"Tropski travnjaci s rijetkim drvećem (Geografija)"
+PRAŠUMA,7,"Gusta tropska šuma visoke bioraznolikosti (Geografija)"
+PUSTINJA,8,"Područje s minimalnim oborinama (Geografija)"
+MONSUN,6,"Sezonski vjetar koji donosi kišu (Geografija)"
+CIRKULACIJA,12,"Kretanje zraka koje raspodjeljuje toplinu (Geografija)"
+SERVER,6,"Središnji čvor koji pruža usluge klijentima (Računalstvo)"
+KLIJENT,7,"Entitet koji traži usluge od servera (Računalstvo)"
+PROTOKOL,8,"Standard koji definira razmjenu podataka (Računalstvo)"
+IP-ADRESA,9,"Identifikator uređaja u mreži (Računalstvo)"
+DOMENA,6,"Hijerarhijski naziv za adresiranje resursa (Računalstvo)"
+ROUTER,6,"Uređaj koji usmjerava mrežni promet (Računalstvo)"
+SWITCH,6,"Uređaj koji povezuje čvorove unutar mreže (Računalstvo)"
+FIREWALL,8,"Sustav filtriranja mrežnog prometa (Računalstvo)"
+ENKRIPCIJA,10,"Skrivanje podataka matematičkom transformacijom (Kriptografija)"
+DEKRIPCIJA,10,"Vraćanje podataka u izvorni oblik (Kriptografija)"
+AUTENTIKACIJA,12,"Provjera identiteta korisnika (Kriptografija)"
+AUTORIZACIJA,12,"Dodjela prava pristupa resursima (Kriptografija)"
+SESIJA,6,"Privremeni kontekst komunikacije između entiteta (Računalstvo)"
+KOLAČIĆ,8,"Mali zapis koji pamti stanje korisnika (Računalstvo)"
+PROPUSNOST,10,"Količina podataka kroz mrežni kanal (Računalstvo)"
+LATENCIJA,9,"Kašnjenje u prijenosu informacija (Računalstvo)"
+PAKET,5,"Osnovna jedinica prijenosa podataka u mreži (Računalstvo)"
+FRAGMENTACIJA,12,"Razbijanje podataka u manje dijelove (Računalstvo)"
+DEFRAGMENTACIJA,12,"Reorganizacija podataka radi učinkovitosti (Računalstvo)"
+CACHEIRANJE,10,"Privremeno spremanje radi bržeg pristupa (Računalstvo)"
+LOAD-BALANCING,12,"Raspodjela zahtjeva na više resursa (Računalstvo)"
+VIRTUALIZACIJA,12,"Apstrakcija fizičkih resursa u logičke (Računalstvo)"
+KONTEJNER,9,"Izolirano okruženje za aplikacije (Računalstvo)"
+ORKESTRACIJA,12,"Koordinacija rada distribuiranih komponenti (Računalstvo)"
+MELODIJA,8,"Linearni slijed tonova koji nosi prepoznatljivu glazbenu ideju (Glazba)"
+HARMONIJA,8,"Vertikalna organizacija tonova u akorde i odnose (Glazba)"
+RITAM,5,"Vremenska raspodjela naglasaka i trajanja (Glazba)"
+TEMPO,5,"Brzina kojom se glazbeni tok odvija (Glazba)"
+DINAMIKA,8,"Varijacija glasnoće unutar izvedbe (Glazba)"
+AKORD,5,"Sklad više tonova koji zvuče istodobno (Glazba)"
+TONALITET,9,"Sustav odnosa tonova oko centralnog tona (Glazba)"
+MODULACIJA,10,"Prijelaz iz jednog tonaliteta u drugi (Glazba)"
+KADENCA,7,"Završni slijed koji stabilizira harmoniju (Glazba)"
+INTERVAL,8,"Udaljenost između dva tona (Glazba)"
+OKTAVA,6,"Interval dvostruke frekvencije (Glazba)"
+TIMBAR,6,"Kvaliteta zvuka koja razlikuje izvore (Glazba)"
+LEGATO,6,"Povezano izvođenje bez prekida između tonova (Glazba)"
+STACCATO,8,"Kratko i odvojeno izvođenje tonova (Glazba)"
+POLIFONIJA,10,"Višeglasje s neovisnim linijama (Glazba)"
+MONOFONIJA,10,"Jednoglasna tekstura bez harmonije (Glazba)"
+ORKSESTRACIJA,12,"Umijeće raspodjele zvuka među instrumentima (Glazba)"
+PARTITURA,9,"Zapis svih dionica u glazbenom djelu (Glazba)"
+ARANŽMAN,9,"Prilagodba skladbe za određeni sastav (Glazba)"
+IMPROVIZACIJA,12,"Spontano stvaranje glazbe u trenutku (Glazba)"
+FUGA,4,"Polifona forma temeljena na imitaciji teme (Glazba)"
+SONATA,6,"Višestavačna forma s razvojnim kontrastima (Glazba)"
+SIMFONIJA,9,"Orkestralno djelo velikog opsega (Glazba)"
+OPERA,5,"Scenska forma koja spaja glazbu i dramu (Glazba)"
+LIBRETO,7,"Tekstualna osnova opernog djela (Glazba)"
+ARPEGGIO,8,"Razlaganje akorda u slijed tonova (Glazba)"
+VIBRATO,7,"Brza oscilacija visine tona (Glazba)"
+GLISSANDO,9,"Kontinuirani prijelaz između tonova (Glazba)"
+SKALA,5,"Uzlazni ili silazni niz tonova (Glazba)"
+DURSKALA,8,"Ljestvica s velikim tercama i vedrim karakterom (Glazba)"
+MOLSKALA,8,"Ljestvica s malim tercama i tamnijim ugođajem (Glazba)"
+NARATOR,7,"Glas koji vodi čitatelja kroz priču (Književnost)"
+FABULA,6,"Osnovni slijed događaja u djelu (Književnost)"
+SIŽE,5,"Način na koji su događaji raspoređeni (Književnost)"
+METAFORA,8,"Prijenos značenja putem sličnosti (Književnost)"
+SIMBOLIKA,9,"Sustav znakova koji nose dublje značenje (Književnost)"
+IRONIJA,7,"Izražavanje suprotnog od doslovnog značenja (Književnost)"
+PARADOKS,8,"Naizgled proturječna tvrdnja s istinom (Filozofija)"
+ALUZIJA,7,"Neizravno upućivanje na poznati kontekst (Književnost)"
+MOTIV,5,"Ponavljajući element koji nosi ideju (Književnost)"
+TEMA,4,"Središnja misao književnog djela (Književnost)"
+LIKOVI,6,"Nositelji radnje i karaktera (Književnost)"
+KONFLIKT,8,"Sukob koji pokreće radnju (Književnost)"
+KATARZA,7,"Emocionalno pročišćenje kroz iskustvo (Književnost)"
+TRAGEDIJA,9,"Žanr koji završava padom junaka (Književnost)"
+KOMEDIJA,8,"Žanr koji koristi humor i ironiju (Književnost)"
+EPOPEJA,7,"Opsežno djelo o herojskim pothvatima (Književnost)"
+NOVELA,6,"Kratka prozna forma s jednim zapletom (Književnost)"
+ROMAN,5,"Opsežna prozna struktura s više linija (Književnost)"
+LIRIKA,6,"Izraz subjektivnih osjećaja u stihu (Književnost)"
+DRAMA,5,"Djelo namijenjeno izvođenju na pozornici (Književnost)"
+STIH,4,"Ritmički organizirana linija teksta (Književnost)"
+RIMA,4,"Ponavljanje glasova na kraju stihova (Književnost)"
+METAR,5,"Obrazac naglašenih i nenaglašenih slogova (Književnost)"
+ANALIZA,7,"Tumačenje strukture i značenja teksta (Književnost)"
+INTERTEKST,11,"Povezanost tekstova kroz citate i aluzije (Književnost)"
+PERSPEKTIVA,11,"Način prikaza prostora kroz odnose veličina (Umjetnost)"
+KOMPOZICIJA,11,"Raspored elemenata unutar vizualnog djela (Umjetnost)"
+KONTRAST,8,"Suprotstavljanje elemenata radi naglaska (Umjetnost)"
+SVJETLO,7,"Element koji definira volumen i atmosferu (Umjetnost)"
+SJENA,5,"Nedostatak svjetla koji modelira formu (Umjetnost)"
+BOJA,4,"Osjetilna kvaliteta svjetlosti različitih valnih duljina (Umjetnost)"
+PALETA,6,"Skup boja koje umjetnik koristi (Umjetnost)"
+TEKSTURA,8,"Površinska kvaliteta koja sugerira dodir (Umjetnost)"
+LINIJA,6,"Osnovni element koji definira oblik (Umjetnost)"
+OBLIK,5,"Dvodimenzionalna konfiguracija granica (Umjetnost)"
+VOLUMEN,7,"Trodimenzionalni aspekt forme (Umjetnost)"
+PROPORCIJA,10,"Odnos veličina unutar kompozicije (Umjetnost)"
+SIMETRIJA,9,"Ravnoteža kroz zrcalne odnose (Umjetnost)"
+ASIMETRIJA,10,"Ravnoteža bez zrcalne jednakosti (Umjetnost)"
+APSTRAKCIJA,11,"Odstupanje od realističnog prikaza (Umjetnost)"
+REALIZAM,8,"Vjeran prikaz stvarnosti bez idealizacije (Umjetnost)"
+IMPRESIONIZAM,12,"Stil koji hvata trenutni dojam svjetla (Umjetnost)"
+EKSPRESIONIZAM,12,"Stil koji naglašava unutarnje stanje (Umjetnost)"
+NADREALIZAM,11,"Spajanje sna i stvarnosti u viziji (Umjetnost)"
+KUBIZAM,7,"Razlaganje oblika na geometrijske ravnine (Umjetnost)"
+FRESKA,6,"Slika izvedena na svježoj žbuci (Umjetnost)"
+ULJESLIKA,9,"Tehnika slikanja pigmentima u ulju (Umjetnost)"
+AKVAREL,8,"Tehnika s transparentnim bojama na papiru (Umjetnost)"
+SKULPTURA,9,"Trodimenzionalno oblikovanje materijala (Umjetnost)"
+KADAR,5,"Osnovna jedinica filmske slike (Film)"
+MONTAŽA,7,"Spajanje kadrova u smislenu cjelinu (Film)"
+REŽIJA,6,"Upravljanje umjetničkim aspektima filma (Film)"
+SCENARIJ,8,"Pisani plan radnje i dijaloga (Film)"
+GLUMA,5,"Utjelovljenje lika kroz izvedbu (Film)"
+KAMERA,6,"Uređaj koji bilježi vizualni zapis (Film)"
+PLAN,4,"Udaljenost kamere od subjekta (Film)"
+KRUPNI-PLAN,11,"Snimka koja naglašava detalj lica (Film)"
+TOTAL,5,"Široki kadar koji prikazuje prostor (Film)"
+DUBINA,6,"Prostorna slojevitost unutar kadra (Film)"
+FOKUS,5,"Oštrina koja usmjerava pažnju gledatelja (Film)"
+KADRIRANJE,10,"Odabir granica vidljivog prostora (Film)"
+SVJETLO,7,"Kontrola osvjetljenja za atmosferu (Film)"
+SOUNDTRACK,10,"Glazbena pratnja koja oblikuje doživljaj (Film)"
+DIEGEZA,7,"Unutarnji svijet filma koji likovi percipiraju (Film)"
+NARACIJA,8,"Način pripovijedanja kroz film (Film)"
+FLASHBACK,9,"Povratak radnje u prošlost (Film)"
+FLASHFORWARD,12,"Skok radnje unaprijed u vremenu (Film)"
+ŽANR,4,"Kategorija koja definira stil i temu filma (Film)"
+TRILER,6,"Žanr koji gradi napetost i neizvjesnost (Film)"
+DRAMA,5,"Žanr fokusiran na emocionalne sukobe (Film)"
+KOMEDIJA,8,"Žanr koji koristi humor kao sredstvo (Film)"
+HOROR,5,"Žanr koji izaziva strah i nelagodu (Film)"
+ANIMACIJA,9,"Tehnika stvaranja pokreta iz statičnih slika (Film)"
+DOKUMENTARAC,12,"Film koji prikazuje stvarne događaje (Film)"
+AUTORSTVO,9,"Prepoznatljiv stil i potpis redatelja (Film)"
+INFLACIJA,9,"Erozija kupovne moći novca kroz rast opće razine cijena (Ekonomija)"
+DEFLACIJA,9,"Smanjenje razine cijena koje odgađa potrošnju (Ekonomija)"
+KAMATNASTOPA,12,"Cijena posuđivanja kapitala kroz vremenski faktor (Ekonomija)"
+LIKVIDNOST,9,"Sposobnost brze pretvorbe imovine u novac (Ekonomija)"
+SOLVENTNOST,10,"Dugoročna sposobnost podmirenja obveza (Ekonomija)"
+BILANCA,7,"Struktura imovine i obveza u određenom trenutku (Ekonomija)"
+AKTIVA,6,"Sve što poduzeće posjeduje i kontrolira (Ekonomija)"
+PASIVA,6,"Izvori financiranja imovine i obveze (Ekonomija)"
+PRIHODI,7,"Novčani priljevi iz poslovnih aktivnosti (Ekonomija)"
+RASHODI,7,"Novčani odljevi potrebni za poslovanje (Ekonomija)"
+DOBITAK,7,"Višak prihoda nad rashodima (Ekonomija)"
+GUBITAK,7,"Negativna razlika prihoda i rashoda (Ekonomija)"
+AMORTIZACIJA,12,"Raspodjela troška dugotrajne imovine kroz vrijeme (Ekonomija)"
+DIVIDENDA,9,"Dio dobiti isplaćen vlasnicima kapitala (Ekonomija)"
+KAPITAL,7,"Vlastiti izvor financiranja poduzeća (Ekonomija)"
+DUGOVI,6,"Obveze koje zahtijevaju buduće otplate (Ekonomija)"
+INVESTICIJA,11,"Ulaganje resursa radi buduće koristi (Ekonomija)"
+PORTFELJ,8,"Skup različitih ulaganja radi diversifikacije (Ekonomija)"
+DIVERZIFIKACIJA,12,"Raspodjela ulaganja radi smanjenja rizika (Ekonomija)"
+RIZIK,5,"Neizvjesnost ishoda s mogućim gubitkom (Ekonomija)"
+PRINOS,6,"Povrat na uloženi kapital kroz vrijeme (Ekonomija)"
+TRŽIŠTE,7,"Mehanizam susreta ponude i potražnje (Ekonomija)"
+PONUDA,6,"Količina dobara dostupna pri određenoj cijeni (Ekonomija)"
+POTRAŽNJA,9,"Želja i sposobnost kupnje dobara (Ekonomija)"
+ELASTICNOST,11,"Osjetljivost količine na promjenu cijene (Ekonomija)"
+MONOPOL,7,"Tržišna struktura s jednim ponuđačem (Ekonomija)"
+OLIGOPOL,8,"Tržište kojim dominira mali broj aktera (Ekonomija)"
+KONKURENCIJA,11,"Suparništvo koje oblikuje cijene i inovacije (Ekonomija)"
+SUBVENCIJA,10,"Državna potpora za smanjenje troškova (Ekonomija)"
+CARINA,6,"Dažbina na uvoz radi zaštite tržišta (Ekonomija)"
+BUDŽET,6,"Plan prihoda i rashoda države (Ekonomija)"
+DEFICIT,7,"Manjak sredstava u odnosu na izdatke (Ekonomija)"
+SUFICIT,7,"Višak prihoda nad rashodima (Ekonomija)"
+BDP,3,"Ukupna novčana vrijednost svih finalnih dobara i usluga proizvedenih u zemlji tijekom godine (Ekonomija)"
+BRUTO-PROIZVOD,12,"Ukupna vrijednost proizvedenih dobara i usluga (Ekonomija)"
+TEČAJ,5,"Omjer vrijednosti između valuta (Ekonomija)"
+DEVALUACIJA,11,"Smanjenje vrijednosti domaće valute (Ekonomija)"
+REVALUACIJA,11,"Povećanje vrijednosti domaće valute (Ekonomija)"
+ZADUŽENOST,11,"Razina obveza u odnosu na prihode (Ekonomija)"
+BANKROT,8,"Stanje nesposobnosti podmirenja dugova (Ekonomija)"
+LIKVIDACIJA,11,"Postupak zatvaranja poslovanja i podjele imovine (Ekonomija)"
+FISKALNA-POLITIKA,17,"Državne mjere upravljanja prihodima i rashodima (Ekonomija)"
+MONETARNA-POLITIKA,18,"Upravljanje novčanom masom i kamatama (Ekonomija)"
+GEOPOLITIKA,11,"Interakcija geografije i političke moći (Politika)"
+HEGEMONIJA,10,"Prevlast jedne sile nad drugima (Politika)"
+MULTIPOLARNO,12,"Svijet s više centara moći (Politika)"
+BIPOLARNO,9,"Ravnoteža između dvije dominantne sile (Politika)"
+SAVEZNISTVO,11,"Formalno udruživanje radi zajedničkih interesa (Politika)"
+SANCIJE,7,"Ekonomske mjere pritiska na države (Politika)"
+EMBARGO,7,"Zabrana trgovine kao politički alat (Politika)"
+DIPLOMACIJA,10,"Upravljanje odnosima među državama (Politika)"
+SUVERENITET,11,"Pravo države na samostalno odlučivanje (Politika)"
+TERITORIJ,9,"Prostor pod političkom kontrolom (Politika)"
+GRANICA,7,"Linija razdvajanja jurisdikcija (Politika)"
+ANEKSIJA,8,"Pripajanje teritorija bez pristanka (Politika)"
+KONFLIKT,8,"Sukob interesa koji eskalira u napetost (Politika)"
+PRIMIRJE,8,"Privremeni prekid neprijateljstava (Politika)"
+OKUPACIJA,9,"Kontrola teritorija vojnom prisutnošću (Politika)"
+PROTEKTORAT,11,"Država pod zaštitom jače sile (Politika)"
+NACIONALIZAM,12,"Ideologija vezana uz identitet naroda (Politika)"
+GLOBALIZACIJA,12,"Umrežavanje ekonomija i kultura (Politika)"
+DEGLOBALIZACIJA,12,"Povlačenje iz globalnih tokova (Politika)"
+MIGRACIJA,9,"Kretanje stanovništva preko granica (Politika)"
+IZBJEGLICE,10,"Osobe prisiljene napustiti dom zbog sukoba (Politika)"
+ENERGETIKA,10,"Sektor koji upravlja izvorima energije (Politika)"
+RESURSI,7,"Prirodna bogatstva od strateške važnosti (Politika)"
+NAFTA,5,"Ključni energent s geopolitičkom težinom (Politika)"
+PLINOVOD,8,"Infrastruktura za transport plina (Politika)"
+TRGOVINSKI-RAT,12,"Sukob država kroz carine i ograničenja (Politika)"
+UTJECAJ,7,"Sposobnost oblikovanja tuđih odluka (Politika)"
+PROPAGANDA,10,"Kontrolirano širenje informacija radi utjecaja (Politika)"
+ALGORITAM,9,"Formalni postupak rješavanja problema u koracima (Računalstvo)"
+UMJETNA-INTELIGENCIJA,12,"Sustavi koji simuliraju kognitivne funkcije (Računalstvo)"
+STROJNOUCENJE,12,"Algoritmi koji uče iz podataka (Računalstvo)"
+NEURONSKA-MREŽA,12,"Model inspiriran biološkim neuronima (Računalstvo)"
+BIGDATA,7,"Veliki skupovi podataka zahtjevni za obradu (Računalstvo)"
+OBLAK,5,"Distribuirana infrastruktura za pohranu i obradu (Računalstvo)"
+SERVER,6,"Središnji sustav koji pruža usluge (Računalstvo)"
+KLIJENT,7,"Korisnički sustav koji traži usluge (Računalstvo)"
+API,3,"Komunikacijsko sučelje između servisa (Računalstvo)"
+SUČELJE,7,"Sloj komunikacije između sustava (Računalstvo)"
+PROTOKOL,8,"Standard razmjene podataka (Računalstvo)"
+ENKRIPCIJA,10,"Zaštita informacija matematičkim metodama (Kriptografija)"
+DEKRIPCIJA,10,"Vraćanje podataka u čitljiv oblik (Kriptografija)"
+BLOCKCHAIN,10,"Distribuirana knjiga zapisa bez središta (Računalstvo)"
+KRIPTOVALUTA,12,"Digitalna valuta temeljena na kriptografiji (Ekonomija)"
+VIRTUALNA-REALNOST,12,"Simulirano okruženje koje imitira stvarnost (Računalstvo)"
+ROBOTIKA,8,"Područje razvoja autonomnih strojeva (Računalstvo)"
+AUTOMATIZACIJA,12,"Zamjena ljudskog rada strojevima (Računalstvo)"
+IOT,3,"Povezivanje uređaja u mrežu komunikacije (Računalstvo)"
+ZALEĐE,6,"Pravilo koje ograničava pozicioniranje napadača (Sport)"
+DRIBLING,8,"Kontrola lopte kroz kretanje i fintiranje (Sport)"
+SERVIS,6,"Početni udarac koji pokreće igru (Sport)"
+SMEČ,4,"Snažan završni udarac iznad mreže (Sport)"
+BLOK,4,"Zaustavljanje napada protivnika na mreži (Sport)"
+PENAL,5,"Kazneni udarac iz blizine gola (Sport)"
+AUTOGOL,7,"Pogodak u vlastitu mrežu (Sport)"
+KONTRA,6,"Brzi prijelaz iz obrane u napad (Sport)"
+FORMACIJA,9,"Raspored igrača na terenu (Sport)"
+TRENING,7,"Proces poboljšanja fizičkih sposobnosti (Sport)"
+IZDRŽLJIVOST,12,"Sposobnost dugotrajnog napora (Sport)"
+SNAGA,5,"Sposobnost generiranja sile (Sport)"
+BRZINA,7,"Sposobnost brzog kretanja (Sport)"
+AGILNOST,8,"Sposobnost promjene smjera kretanja (Sport)"
+KOORDINACIJA,12,"Usklađenost pokreta tijela (Sport)"
+REFLEKS,7,"Brza reakcija na podražaj (Sport)"
+STRATEGIJA,10,"Plan postizanja pobjede (Sport)"
+TAKTIKA,7,"Operativna primjena strategije (Sport)"
+SUDAC,5,"Neutralni arbitar koji provodi pravila (Sport)"
+KAPETAN,7,"Voditelj momčadi na terenu (Sport)"
+TRANSFER,8,"Premještaj igrača između klubova (Sport)"
+LIGA,4,"Natjecateljski sustav s više timova (Sport)"
+TURNIR,6,"Natjecanje eliminacijskog tipa (Sport)"
+FINALE,6,"Završna utakmica koja odlučuje pobjednika (Sport)"
+MREŽA,5,Sustav povezanih čvorova za razmjenu podataka (Računalstvo)
+SUČELJE,7,Sloj koji omogućuje komunikaciju korisnika i sustava (Računalstvo)
+POSLUŽITELJ,11,Računalni sustav koji odgovara na zahtjeve klijenata (Računalstvo)
+KLASTER,7,Skup povezanih računala koji djeluju kao cjelina (Računalstvo)
+MEMORIJSKI,10,Povezan s pohranom i dohvatom podataka (Računalstvo)
+PROCESOR,8,Komponenta koja izvršava instrukcije programa (Računalstvo)
+PREKIDAČ,8,Uređaj koji usmjerava promet unutar mreže (Računalstvo)
+USMJERIVAČ,10,Uređaj koji određuje putanju mrežnih paketa (Računalstvo)
+PODATAK,7,Elementarna jedinica informacije (Računalstvo)
+DATOTEKA,8,Organizirana cjelina podataka na disku (Računalstvo)
+DIREKTORIJ,10,Hijerarhijska mapa za organizaciju datoteka (Računalstvo)
+AUTENTIKACIJA,12,Postupak provjere identiteta korisnika (Računalstvo)
+AUTORIZACIJA,12,Proces dodjele prava pristupa resursima (Računalstvo)
+ENKRIPCIJA,10,Pretvaranje čitljivog teksta u nečitljiv oblik (Kriptografija)
+DEKRIPCIJA,10,Vraćanje šifriranog sadržaja u izvorni oblik (Kriptografija)
+KRIPTOGRAM,10,Poruka zapisana šifriranim simbolima (Kriptografija)
+KLJUČEVI,8,Tajni parametri koji omogućuju šifriranje i dešifriranje (Kriptografija)
+POTPIS,6,Kriptografski dokaz autentičnosti poruke (Kriptografija)
+SAŽETAK,7,Kompaktni prikaz podataka dobiven hashiranjem (Kriptografija)
+SOLIRANJE,9,Dodavanje nasumičnih znakova prije hashiranja (Kriptografija)
+STANICA,7,Osnovna funkcionalna jedinica živih organizama (Biologija)
+TKIVO,5,Skup sličnih stanica s istom funkcijom (Biologija)
+ORGAN,5,Struktura sastavljena od više tkiva (Biologija)
+SUSTAV,6,Skup organa koji zajednički obavljaju funkciju (Biologija)
+ORGANIZAM,9,Živo biće sposobno za samostalni život (Biologija)
+NASLJEĐE,8,Prijenos genetskih informacija s roditelja (Biologija)
+MUTACIJA,8,Promjena u genetskom materijalu (Biologija)
+EVOLUCIJA,9,Postupna promjena vrsta kroz generacije (Biologija)
+SELEKCIJA,9,Proces preživljavanja najbolje prilagođenih (Biologija)
+DIJAGNOZA,9,Utvrđivanje bolesti na temelju simptoma (Medicina)
+TERAPIJA,8,Skup postupaka za liječenje bolesti (Medicina)
+SIMPTOM,7,Pojava koja ukazuje na bolest (Medicina)
+BOLEST,6,Poremećaj normalne funkcije organizma (Medicina)
+ANATOMIJA,9,Znanost o građi tijela (Medicina)
+FIZIOLOGIJA,11,Znanost o funkcijama organizma (Medicina)
+MOLEKULA,8,Skup atoma povezanih kemijskim vezama (Kemija)
+ATOMSKI,7,Povezan s građom atoma (Kemija)
+REAKCIJA,8,Proces pretvorbe jedne tvari u drugu (Kemija)
+OTOPINA,7,Homogena smjesa dviju ili više tvari (Kemija)
+KATALIZA,8,Ubrzavanje reakcije bez promjene tvari (Kemija)
+SILA,4,Uzrok promjene gibanja tijela (Fizika)
+ENERGIJA,8,Sposobnost obavljanja rada (Fizika)
+SNAGA,5,Brzina obavljanja rada (Fizika)
+BRZINA,7,Prijeđeni put u jedinici vremena (Fizika)
+PLANET,6,Nebesko tijelo koje kruži oko zvijezde (Astronomija)
+ZVIJEZDA,8,Užarena kugla plina koja emitira energiju (Astronomija)
+SVEMIR,6,Ukupnost prostora i materije (Astronomija)
+ORBITE,6,Putanje tijela pod utjecajem gravitacije (Astronomija)
+KONTINENT,9,Velika kopnena masa okružena oceanima (Geografija)
+RIJEKA,6,Stalni tok vode kroz korito (Geografija)
+JEZERO,6,Stajaća voda u udubini kopna (Geografija)
+PLANINA,7,Uzdignuti reljefni oblik (Geografija)
+CARSTVO,8,Država pod vlašću cara (Povijest)
+REPUBLIKA,9,Država bez nasljednog vladara (Povijest)
+REVOLUCIJA,10,Nagla promjena političkog poretka (Povijest)
+OLIMP,5,Planina prebivalište bogova (Mitologija)
+ZEUS,4,Vrhovni bog groma (Mitologija)
+HERA,4,Božica braka i obitelji (Mitologija)
+SUSTAV,6,Brojevni (Matematika)
+ZBROJ,5,Rezultat zbrajanja (Matematika)
+UMNOŽAK,7,Rezultat množenja (Matematika)
+RITAM,5,Organizacija trajanja tonova (Glazba)
+TONOVI,6,Osnovni elementi glazbenog sustava (Glazba)
+SLIKA,5,Vizualni prikaz na podlozi (Umjetnost)
+KIPARSTVO,9,Umjetnost oblikovanja volumena (Umjetnost)
+KADAR,5,Osnovna jedinica filmske slike (Film)
+SCENA,5,Skup povezanih kadrova (Film)
+TRŽIŠTE,7,Sustav razmjene dobara i usluga (Ekonomija)
+DOBIT,5,Višak prihoda nad rashodima (Ekonomija)
+VLADA,5,Izvršno tijelo države (Politika)
+IZBORI,6,Postupak odabira predstavnika (Politika)
+IGRAČ,5,Sudionik sportskog natjecanja (Sport)
+LOPTA,5,Predmet kojim se igra u mnogim sportovima (Sport)
+SIGURNOST,9,Svojstvo sustava da odolijeva neovlaštenom pristupu (Računalstvo)
+DRETVA,6,Jedinica izvođenja unutar procesa koja dijeli resurse (Računalstvo)
+ZASTOJ,6,Stanje u kojem procesi međusobno blokiraju napredak (Računalstvo)
+RASPODJELA,10,Način dodjele resursa među procesima (Računalstvo)
+SPOJENOST,9,Stupanj ovisnosti između komponenti sustava (Računalstvo)
+ODVAJANJE,9,Smanjenje međusobne ovisnosti dijelova sustava (Računalstvo)
+PRIORITET,8,Redoslijed izvršavanja zadataka prema važnosti (Računalstvo)
+ČEKANJE,7,Vrijeme koje proces provodi bez izvršavanja (Računalstvo)
+REDOSLIJED,10,Točan poredak izvršavanja operacija (Računalstvo)
+ULAZ,4,Podaci koji se unose u sustav (Računalstvo)
+IZLAZ,5,Rezultat obrade podataka (Računalstvo)
+OBRADA,6,Transformacija ulaznih podataka u izlaz (Računalstvo)
+POHRANA,7,Čuvanje podataka za kasniju uporabu (Računalstvo)
+BRISANJE,8,Uklanjanje podataka iz sustava (Računalstvo)
+PRETRAGA,8,Pronalaženje podataka prema kriteriju (Računalstvo)
+SORTIRANJE,10,Slaganje podataka po određenom pravilu (Računalstvo)
+SAŽIMANJE,9,Smanjenje veličine podataka uz očuvanje sadržaja (Računalstvo)
+RAŠČLAMBA,9,Razdvajanje složenog sustava na dijelove (Računalstvo)
+PREUSMJERENJE,12,Promjena odredišta mrežnog zahtjeva (Računalstvo)
+ŠIFRARNIK,9,Skup pravila za pretvorbu znakova u kod (Kriptografija)
+ZAMJENA,7,Metoda šifriranja promjenom znakova (Kriptografija)
+PREMJEŠTAJ,10,Metoda šifriranja promjenom redoslijeda (Kriptografija)
+TAJNOST,7,Svojstvo da podaci nisu dostupni neovlaštenima (Kriptografija)
+POVJERLJIVOST,12,Zaštita informacija od neovlaštenog pristupa (Kriptografija)
+NEPOBITNOST,11,Svojstvo da se radnja ne može poreći (Kriptografija)
+DIŠNI,5,Povezan s izmjenom plinova u organizmu (Biologija)
+KRVOTOK,7,Sustav prijenosa tvari kroz tijelo (Biologija)
+ŽIVČANI,7,Sustav prijenosa impulsa (Biologija)
+MIŠIĆNI,7,Povezan s kontrakcijom i pokretom (Biologija)
+KOŠTANI,7,Pruža potporu i zaštitu tijelu (Biologija)
+RAZMNOŽAVANJE,12,Proces stvaranja potomaka (Biologija)
+CJEPIVO,7,Pripravak koji potiče imunitet (Medicina)
+ZARAZA,6,Prijenos bolesti s jedinke na jedinku (Medicina)
+LIJEČENJE,9,Postupci uklanjanja bolesti (Medicina)
+OPORAVAK,8,Povratak zdravlja nakon bolesti (Medicina)
+VEZA,4,Sila koja povezuje atome u molekuli (Kemija)
+SMJESA,6,Kombinacija više tvari bez kemijske reakcije (Kemija)
+TALOG,5,Kruta tvar nastala iz otopine (Kemija)
+ISPARAVANJE,11,Pretvorba tekućine u plin (Kemija)
+TLAK,4,Sila po jedinici površine (Fizika)
+VALOVI,6,Širenje poremećaja kroz prostor (Fizika)
+TOPLINA,7,Prijenos energije zbog razlike temperature (Fizika)
+SUSTAV,6,Skup međusobno povezanih elemenata (Astronomija)
+MAGLICA,7,Oblak plina i prašine u svemiru (Astronomija)
+SATELIT,7,Tijelo koje kruži oko planeta (Astronomija)
+OBALA,5,Granica kopna i mora (Geografija)
+PODNEBLJE,9,Skup klimatskih obilježja područja (Geografija)
+NADMORSKA,10,Visina iznad razine mora (Geografija)
+VOJSKA,6,Organizirana oružana sila države (Povijest)
+BITKA,5,Sukob dviju vojski (Povijest)
+OPSADA,6,Okruživanje grada radi osvajanja (Povijest)
+BOŽANSTVO,9,Nadnaravno biće s moćima (Mitologija)
+PROROČANSTVO,11,Predviđanje budućih događaja (Mitologija)
+RAZLOMAK,8,Omjer dvaju cijelih brojeva (Matematika)
+JEDNADŽBA,9,Izraz s nepoznanicom i jednakosti (Matematika)
+AKORDI,6,Skup tonova koji zvuče zajedno (Glazba)
+LJESTVICA,9,Uređeni niz tonova (Glazba)
+CRTEŽ,6,Prikaz linijama bez volumena (Umjetnost)
+PLATNO,6,Površina za slikanje (Umjetnost)
+REŽISER,7,Osoba koja vodi snimanje filma (Film)
+GLUMAC,6,Osoba koja utjelovljuje lik (Film)
+ULAGANJE,8,Stavljanje kapitala radi dobiti (Ekonomija)
+CIJENA,6,Vrijednost izražena u novcu (Ekonomija)
+STRANKA,7,Politička organizacija s programom (Politika)
+ZAKONI,6,Propisi koji uređuju društvo (Politika)
+TRČANJE,7,Kretanje brzim korakom (Sport)
+SKOKOVI,7,Pokreti odraza i doskoka (Sport)
+KODIRANJE,9,Pretvaranje informacija u strukturirani zapis razumljiv stroju (Računalstvo)
+DEKODIRANJE,11,Obrnuti proces vraćanja zapisa u izvorni oblik (Računalstvo)
+OPTIMIZACIJA,12,Poboljšanje učinkovitosti bez promjene funkcije (Računalstvo)
+SIMULACIJA,10,Modeliranje stvarnih procesa u virtualnom okruženju (Računalstvo)
+EMULACIJA,9,Oponašanje rada drugog sustava na razini funkcije (Računalstvo)
+KOMPATIBILNOST,12,Sposobnost rada s različitim sustavima bez konflikta (Računalstvo)
+NEZAVISNOST,11,Svojstvo rada bez oslanjanja na druge komponente (Računalstvo)
+IZVRŠAVANJE,10,Proces pokretanja instrukcija programa (Računalstvo)
+PONAVLJANJE,10,Višestruko izvođenje iste operacije (Računalstvo)
+UVJETOVANJE,10,Grananje toka programa na temelju logičkog uvjeta (Računalstvo)
+PRIJENOSNIK,10,Medij za prijenos podataka između sustava (Računalstvo)
+SIGURNOSNI,10,Povezan sa zaštitom sustava od prijetnji (Računalstvo)
+PRIJAVA,7,Postupak ulaska korisnika u sustav (Računalstvo)
+ODJAVA,7,Postupak izlaska korisnika iz sustava (Računalstvo)
+ZAPORKA,7,Tajni niz znakova za pristup (Kriptografija)
+KRIPTOSUSTAV,12,Skup algoritama i ključeva za zaštitu podataka (Kriptografija)
+AUTENTIČNOST,12,Svojstvo koje potvrđuje izvor informacije (Kriptografija)
+INTEGRITET,9,Jamstvo nepromijenjenosti podataka (Kriptografija)
+AUTORIZIRAN,11,Povezan s odobrenim pristupom (Kriptografija)
+TAJNIKOD,8,Skriveni način zapisivanja informacija (Kriptografija)
+METABOLIZAM,11,Skup kemijskih procesa u organizmu (Biologija)
+DISANJE,7,Proces izmjene kisika i ugljikova dioksida (Biologija)
+PROBAVA,7,Razgradnja hrane na jednostavnije tvari (Biologija)
+APSORPCIJA,10,Upijanje hranjivih tvari u organizmu (Biologija)
+KRVNEŽILE,10,Cjevasti sustav za prijenos krvi (Biologija)
+NEURONSKI,9,Povezan s prijenosom živčanih impulsa (Biologija)
+REFLEKSNI,9,Automatski odgovor na podražaj (Biologija)
+HORMONALNI,10,Povezan s kemijskom regulacijom tijela (Biologija)
+DIJAGNOSTIČKI,12,Povezan s utvrđivanjem bolesti (Medicina)
+TERAPIJSKI,10,Povezan s liječenjem bolesti (Medicina)
+ANALGETSKI,10,Povezan s ublažavanjem boli (Medicina)
+IMUNOLOŠKI,11,Povezan s obrambenim sustavom tijela (Medicina)
+KIRURŠKI,8,Povezan s operativnim zahvatima (Medicina)
+REAKTANT,8,Tvar koja ulazi u kemijsku reakciju (Kemija)
+PRODUKT,7,Tvar nastala kemijskom reakcijom (Kemija)
+RAVNOTEŽA,9,Stanje jednakih brzina reakcija (Kemija)
+OTAPALO,7,Tvar koja otapa druge tvari (Kemija)
+ZASIĆENJE,9,Maksimalna količina otopljene tvari (Kemija)
+GIBANJE,7,Promjena položaja tijela u prostoru (Fizika)
+PUTANJA,7,Linija kretanja tijela (Fizika)
+UBRZANJE,9,Promjena brzine tijekom vremena (Fizika)
+ZAKONITOST,10,Opće pravilo koje opisuje prirodnu pojavu (Fizika)
+ENERGETSKI,10,Povezan s prijenosom energije (Fizika)
+KONSTELACIJA,12,Skup zvijezda prepoznatljivog oblika (Astronomija)
+ROTACIJSKI,10,Povezan s okretanjem tijela (Astronomija)
+REVOLUCIJSKI,12,Povezan s kruženjem oko drugog tijela (Astronomija)
+SVJETLINA,9,Mjera intenziteta zračenja objekta (Astronomija)
+RELJEFNI,8,Povezan s oblikom Zemljine površine (Geografija)
+RAVNICA,7,Nisko i ravno područje (Geografija)
+VISORAVAN,9,Uzdignuta ravna površina (Geografija)
+UDOLINA,7,Niži dio između uzvisina (Geografija)
+KRALJEVSTVO,11,Država kojom vlada kralj (Povijest)
+USTANAK,7,Pobuna protiv vlasti (Povijest)
+SAVEZ,5,Sporazum između država ili skupina (Povijest)
+KOLONIJA,8,Područje pod upravom druge države (Povijest)
+MITOLOŠKI,10,Povezan s pričama o bogovima (Mitologija)
+ČUDOVIŠTE,9,Nadnaravno biće zastrašujućeg izgleda (Mitologija)
+POLUBOG,7,Potomak boga i čovjeka (Mitologija)
+GEOMETRIJA,10,Grana matematike koja proučava oblike (Matematika)
+RAČUNANJE,9,Izvođenje matematičkih operacija (Matematika)
+NEPOZNANICA,11,Varijabla čija vrijednost nije zadana (Matematika)
+TEMPO,5,Brzina izvođenja glazbe (Glazba)
+DINAMIKA,8,Promjene glasnoće u izvedbi (Glazba)
+HARMONIKA,9,Instrument koji proizvodi tonove mijehom (Glazba)
+SKULPTURA,9,Trodimenzionalno umjetničko djelo (Umjetnost)
+PORTRET,7,Prikaz osobe u umjetnosti (Umjetnost)
+PEJZAŽ,6,Prikaz prirodnog krajolika (Umjetnost)
+SCENARIJ,8,Pisani plan filmske radnje (Film)
+KOSTIMI,7,Odjeća koja definira likove u filmu (Film)
+SNIMANJE,8,Proces bilježenja filmskih scena (Film)
+TRGOVINA,8,Razmjena dobara i usluga (Ekonomija)
+POTROŠNJA,9,Korištenje dobara i usluga (Ekonomija)
+PROIZVODNJA,11,Stvaranje dobara i usluga (Ekonomija)
+PARLAMENT,9,Zakonodavno tijelo države (Politika)
+DEMOKRATSKI,11,Povezan s vlašću naroda (Politika)
+OPORBA,6,Politička skupina protiv vlasti (Politika)
+NATJECANJE,10,Organizirano sportsko nadmetanje (Sport)
+PLIVANJE,8,Kretanje kroz vodu uz pomoć udova (Sport)
+RAST,4,Povećanje veličine i mase organizma (Biologija)
+RAZVOJ,6,Promjene koje vode do zrelosti organizma (Biologija)
+DIJELJENJE,9,Proces umnažanja stanica (Biologija)
+PRILAGODBA,10,Sposobnost organizma da odgovori na okolinu (Biologija)
+PATOLOŠKI,9,Povezan s bolesnim promjenama u tijelu (Medicina)
+KLINIČKI,8,Povezan s neposrednim liječenjem pacijenata (Medicina)
+DIJAGNOSTIKA,12,Skup metoda za otkrivanje bolesti (Medicina)
+OTOPLJENI,9,Stanje tvari unutar otapala (Kemija)
+HLAPLJIVI,9,Sklon prelasku u plinovito stanje (Kemija)
+NEUTRALNI,9,Tvar bez izražene kiselosti ili bazičnosti (Kemija)Ž
+REAKCIJA,8,Kemijska  (Kemija)
+OPTIKA,6,Grana fizike koja proučava svjetlost (Fizika)
+AKUSTIKA,8,Proučavanje zvučnih valova (Fizika)
+ROTACIJA,8,Okretanje tijela oko vlastite osi (Astronomija)
+REVOLUCIJA,10,Kruženje tijela oko drugog tijela (Astronomija)
+PODRUČJE,8,Geografski omeđen prostor (Geografija)
+NASLAGANJE,10,Postupno taloženje materijala (Geografija)
+CARSKI,6,Povezan s vlašću cara (Povijest)
+RATNI,5,Povezan s oružanim sukobima (Povijest)
+MIRNI,5,Povezan s razdobljem bez sukoba (Povijest)
+POVIJESNI,9,Povezan s prošlim događajima (Povijest)
+BOŽANSKI,8,Povezan s nadnaravnom moći (Mitologija)
+PROROČKI,8,Povezan s predviđanjem sudbine (Mitologija)
+LEGENDARNI,10,Povezan s usmenom predajom (Mitologija)
+RAČUNSKI,8,Povezan s izvođenjem matematičkih operacija (Matematika)
+BROJČANI,8,Povezan s prikazom brojeva (Matematika)
+ZBROJNI,7,Povezan s operacijom zbrajanja (Matematika)
+MNOŽNI,6,Povezan s operacijom množenja (Matematika)
+TONSKI,6,Povezan s visinom i bojom tona (Glazba)
+RITMIČKI,9,Povezan s vremenskim obrascima u glazbi (Glazba)
+MELODIČNI,10,Povezan s nizom tonova u melodiji (Glazba)
+SLIKARSKI,9,Povezan s tehnikom slikanja (Umjetnost)
+CRTAČKI,8,Povezan s linijskim prikazom (Umjetnost)
+UMJETNIČKI,9,Povezan s estetskim izražavanjem (Umjetnost)
+FILMSKI,7,Povezan s produkcijom i analizom filma (Film)
+GLUMAČKI,8,Povezan s izvedbom uloga (Film)
+REDATELJSKI,11,Povezan s vođenjem filmske produkcije (Film)
+TRŽIŠNI,7,Povezan s razmjenom dobara (Ekonomija)
+FINANCIJSKI,11,Povezan s upravljanjem novcem (Ekonomija)
+POSLOVNI,8,Povezan s organizacijom rada i dobiti (Ekonomija)
+POLITIČKI,9,Povezan s upravljanjem državom (Politika)
+ZAKONODAVNI,11,Povezan s donošenjem zakona (Politika)
+IZVRŠNI,7,Povezan s provođenjem odluka (Politika)
+SPORTSKI,8,Povezan s tjelesnim natjecanjem (Sport)
+ATOM,4,Osnovna čestica tvari koja se kemijski ne može dalje dijeliti (kemija)
+GENA,4,Odsječak DNA koji nosi uputu za sintezu jednog proteina (biologija)
+LIPA,4,Drvo čiji med pčele najradije proizvode u kontinentalnoj klimi (botanika)
+AORT,4,Najveća arterija koja izlazi izravno iz lijeve klijetke srca (anatomija)
+BAZA,4,Tvar koja u otopini oslobađa hidroksilne ione i neutralizira kiseline (kemija)
+CIST,4,Šupljina obavijena membranom koja se abnormalno formira u tkivu (medicina)
+DOZA,4,Količina tvari ili zračenja koja se unosi u organizam u jednom navratu (farmacija)
+FAZA,4,Vremenski ili prostorno odvojeni stadij nekog procesa ili pojave (fizika)
+GAMA,4,Treće slovo grčke abecede koje označava elektromagnetsko visokofrekventno zračenje (fizika)
+HEMO,4,Prefiks koji označava prisutnost ili vezu s krvlju u medicinskoj terminologiji (medicina)
+IZON,4,Linija na karti koja spaja točke jednake vrijednosti neke meteorološke veličine (meteorologija)
+KLON,4,Genetski identičan organizam nastao nespolnim razmnožavanjem jedne stanice (biologija)
+LIPA,4,Monetarna jedinica koja je stoti dio hrvatske kune (ekonomija)
+MASA,4,Mjera inercije tijela koja ostaje konstantna neovisno o gravitaciji (fizika)
+NEON,4,Plemeniti plin atomskog broja 10 koji se koristi u rasvjeti (kemija)
+OPNA,4,Tanka elastična tvorba koja obavija organe ili odvaja tjelesne šupljine (anatomija)
+PION,4,Nestabilna hadronska čestica koja posreduje u jakoj nuklearnoj sili (fizika)
+REON,4,Administrativno-prostorna jedinica unutar gradskog područja (geografija)
+SOMA,4,Tijelo organizma u suprotnosti s reproduktivnim stanicama (biologija)
+TEZA,4,Iskaz koji se dokazuje argumentacijom u znanstvenom ili filozofskom diskursu (filozofija)
+URNA,4,Posuda za čuvanje pepela kremiranog pokojnika ili glasačkih listića (povijest)
+VENA,4,Krvna žila koja krv vraća prema srcu pod niskim tlakom (anatomija)
+ZONA,4,Prostorno ili vremenski omeđeno područje s posebnim svojstvima (geografija)
+ALFA,4,Prvo slovo grčke abecede koje označava i vrstu radioaktivnog zračenja (fizika)
+BETA,4,Vrsta radioaktivnog raspada pri kojem jezgra emitira elektron (fizika)
+ETIL,4,Ugljikovodični radikal s dva ugljikova atoma koji čini osnovu alkohola (kemija)
+FOTO,4,Prefiks koji se odnosi na svjetlost u složenim znanstvenim pojmovima (fizika)
+GLOB,4,Okruglo tijelo ili proteinska frakcija krvne plazme (biologija)
+HOMO,4,Latinsko ime roda kojemu pripada jedina preživjela vrsta modernog čovjeka (antropologija)
+IKON,4,Sveta slika u istočnom kršćanstvu s posebnom liturgijskom ulogom (religija)
+JUTA,4,Biljna vlakna tropske biljke koja se koriste za izradu grubih tkanina (botanika)
+KOMA,4,Stanje potpune nesvijesti iz kojeg bolesnik ne može biti probuđen podražajem (medicina)
+LAVA,4,Rastopljena magma koja izlazi na površinu Zemlje kroz vulkanski otvor (geologija)
+MITA,4,Prisilni besplatni rad podanika za feudalnog gospodara ili državu (povijest)
+NOVA,4,Zvijezda koja naglo povećava sjaj eksplozijom na svojoj površini (astronomija)
+ORDA,4,Nomadska vojna i politička organizacija stepskih naroda srednje Azije (povijest)
+PAKT,4,Formalni sporazum između država ili stranaka s obvezujućim učinkom (pravo)
+RASA,4,Skupina organizama unutar vrste s naslijeđenim zajedničkim obilježjima (biologija)
+SAGA,4,Staroislandska proza koja bilježi herojska djela i rodoslovlja nordijskih vladara (književnost)
+TAKT,4,Osnovna ritamska jedinica glazbenog zapisa između dvije taktne crte (glazba)
+UROB,4,Stanje trovanja organizma vlastitim metaboličkim produktima (medicina)
+VELA,4,Latinski naziv za jedra antičkih brodova koji se koristi u astronomiji (astronomija)
+WATT,4,Mjerna jedinica za snagu koja odgovara jednom džulu po sekundi (fizika)
+XENO,4,Prefiks koji označava nešto strano ili tuđe u znanstvenoj terminologiji (lingvistika)
+YOGA,4,Sustav duhovnih i tjelesnih vježbi koji potječe iz vedske filozofije (filozofija)
+ZIMA,4,Godišnje doba obilježeno najkraćim danima i najnižim temperaturama (meteorologija)
+ACIL,4,Funkcionalna skupina nastala uklanjanjem hidroksilne grupe iz karboksilne kiseline (kemija)
+BIOL,4,Skraćenica za disciplinu koja proučava žive organizme i životne procese (biologija)
+CINK,4,Metal atomskog broja 30 koji štiti čelik od korozije postupkom pocinčavanja (kemija)
+DEJA,4,Psihološki fenomen lažnog prepoznavanja novog iskustva kao već doživljenog (psihologija)
+ELAN,4,Unutarnji poticaj i entuzijazam koji pokreće osobu prema ostvarenju cilja (psihologija)
+FERM,4,Radioaktivni transuranski element atomskog broja 100 nazvan po fizičaru (kemija)
+GNJS,4,Tekući produkt upale bogat bijelim krvnim stanicama i razorenim tkivom (medicina)
+HALO,4,Optička pojava u obliku svjetlosnog prstena oko Sunca uzrokovana ledom (meteorologija)
+IMAM,4,Vjerski vođa koji predvodi molitvu i duhovni je autoritet u islamu (religija)
+JAZZ,4,Glazbeni žanr afroameričkog podrijetla temeljen na improvizaciji i sinkopi (glazba)
+KREZ,4,Lidijski kralj iz 6. st. pr. Kr. čije je bogatstvo postalo poslovičnom mjerom (povijest)
+LUES,4,Zarazna spolna bolest uzrokovana bakterijom Treponema pallidum (medicina)
+MEJA,4,Granična crta između dvaju posjeda ili administrativnih jedinica (pravo)
+NERV,4,Snop aksona koji prenosi živčane impulse između mozga i periferije (anatomija)
+OPAL,4,Amorfni mineral silicija s igrom boja uzrokovanom difrakcijom svjetlosti (geologija)
+PULS,4,Ritmično širenje arterija uzrokovano sistoličkim izbačajem srca (medicina)
+ROMB,4,Četverokut čije su sve stranice jednake ali kutovi nisu pravi (matematika)
+SIMA,4,Donji dio Zemljine kore sastavljen pretežno od silicija i magnezija (geologija)
+TORF,4,Nakupina djelomično raspalih biljnih ostataka u močvarnim uvjetima (geologija)
+UZUS,4,Ustaljeni način postupanja koji je društveno prihvaćen kao norma (pravo)
+VENT,4,Otvor na vulkanu ili oceanskom dnu kroz koji izlaze plinovi i fluidi (geologija)
+XEMA,4,Rod arktičkih galebova koji gnijezde na tundri polarnih predjela (zoologija)
+YMEN,4,Tanka sluznica na ulazu u rodnicu čiji status nema anatomsku funkciju (anatomija)
+ZEBU,4,Domestificirani vol s grbom tropskog podrijetla otporan na parazite (zoologija)
+ARPA,4,Glazbalo s nizom žica različite dužine postavljenih u okviru trokutnog oblika (glazba)
+BUZA,4,Slabo alkoholno piće od fermentiranog prosa koje se pije na Balkanu (etnologija)
+CELA,4,Najmanji prostor zatvorskog sustava namijenjen izolaciji pojedinca (pravo)
+DEJA,4,Unutarnji dio grčkog hrama u kojemu je stajao kip božanstva (arhitektura)
+EFOD,4,Svećenička odjeća u starozavjetnoj tradiciji izatkana od skupocjenog materijala (religija)
+FEON,4,Sintaktička jedinica koja obuhvaća glagol i sve njegove dopune (lingvistika)
+GETO,4,Urbana četvrt u kojoj je određena skupina bila prisilno ili neformalno izoliirana (povijest)
+HAPS,4,Stariji izraz za uhićenje i privođenje u zatvor bez formalnog postupka (pravo)
+IAMB,4,Metrička stopa od jednog kratkog i jednog dugog sloga u klasičnoj poeziji (književnost)
+JAUK,4,Refleksni zvučni izraz boli ili iznenadnog straha bez voljne kontrole (medicina)
+KULT,4,Sustav vjerskih obreda usmjerenih prema određenom božanstvu ili osobi (religija)
+LOFT,4,Visoki otvoreni stambeni prostor nastao prenamjenom industrijskog objekta (arhitektura)
+MRAK,4,Odsutnost vidljivog elektromagnetskog zračenja u prostoru (fizika)
+NULA,4,Jedini cijeli broj koji nije ni pozitivan ni negativan i neutralni je element zbrajanja (matematika)
+OBST,4,Zapreka ili smetnja koja sprječava slobodno odvijanje nekog postupka (pravo)
+PRAG,4,Minimalna vrijednost podražaja potrebna za aktivaciju živčanog odgovora (psihologija)
+RUTA,4,Biljka s eteričnim uljima korištena u antici kao protuotrov i abortiv (botanika)
+SEKT,4,Vjerska zajednica koja se odcijepila od matične crkve oko spornih doktrina (religija)
+TOTEM,4,Prirodni simbol ili predak koji plemensku skupinu definira i štiti (antropologija)
+URBS,4,Latinski pojam za grad kao fizički i pravni entitet u rimskoj civilizaciji (povijest)
+VETO,4,Pravo jednog tijela da blokira odluku drugog bez mogućnosti nadglasavanja (pravo)
+WERG,4,Otkupnina za ubojstvo u germanskom pravu koja sprječava krvnu osvetu (povijest)
+XILO,4,Prefiks koji označava vezu s drvom u glazbenim i kemijskim pojmovima (lingvistika)
+YLEM,4,Hipotetska pratvrar visoke gustoće i temperature iz koje je nastao svemir (astronomija)
+ZEON,4,Apstraktni pojam za onaj trenutak kada proces dostiže kritičnu točku (filozofija)
+ABIS,4,Bezdan ili ponor neizmjerne dubine u antičkoj kozmologiji (mitologija)
+DEJA,4,Stanje dubokog mentalnog i fizičkog iscrpljenja bez organske podloge (psihologija)
+EKOT,4,Refleksija zvučnog vala od površine koja ga vraća prema izvoru (fizika)
+FILA,4,Osnovna taksonomska jedinica iznad razreda u biološkoj klasifikaciji (biologija)
+GRAM,4,Osnovna jedinica mase u metričkom sustavu definirana masom vode (fizika)
