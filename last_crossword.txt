@@ -1,0 +1,18 @@
+seed: 10
+
+# S I N U S #
+I # Z # D # S
+Z O O N O Z A
+V # H # L # V
+O T O P I N A
+R # R # N # N
+# Z A R A Z A
+
+(0,1) across SINUS      - Šupljina obložena sluznicom povezana s nosnom šupljinom (Anatomija)
+(0,4) down   UDOLINA    - Niži dio između uzvisina (Geografija)
+(0,2) down   IZOHORA    - Proces pri konstantnom volumenu (Fizika)
+(2,0) across ZOONOZA    - Bolest koja prelazi sa životinja na ljude (Medicina)
+(6,1) across ZARAZA     - Prijenos bolesti s jedinke na jedinku (Medicina)
+(1,0) down   IZVOR      - Mjesto gdje voda izlazi na površinu (Geografija)
+(4,0) across OTOPINA    - Homogena smjesa dviju ili više tvari (Kemija)
+(1,6) down   SAVANA     - Tropski travnjaci s rijetkim drvećem (Geografija)
